@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Home | Daily Quotes{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-8 col-lg-6">
+    <div class="p-4 overlay shadow">
+      <figure class="text-center">
+        <blockquote class="blockquote fs-4 mb-3">“{{ quote.text }}”</blockquote>
+        <figcaption class="blockquote-footer mb-0">{{ quote.author }}</figcaption>
+      </figure>
+      <div class="text-center mt-3">
+        <a href="{% url 'home' %}" class="btn btn-primary">New Quote</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

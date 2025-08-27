@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}About | Portfolio{% endblock %}
+{% block content %}
+<h1>About</h1>
+<p>I build full-stack apps with a focus on performance and UX.</p>
+<h2>Skills</h2>
+<ul class="skills">
+  {% for s in skills %}
+  <li class="{% if s.is_primary %}skill-primary{% else %}skill-secondary{% endif %}">
+    <span class="skill-name">{{ s.name }}</span>
+    {% if s.level >= 4 %}
+    <span class="badge">Advanced</span>
+    {% elif s.level == 3 %}
+    <span class="badge">Intermediate</span>
+    {% else %}
+    <span class="badge">Learning</span>
+    {% endif %}
+  </li>
+  {% empty %}
+  <li>No skills added.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

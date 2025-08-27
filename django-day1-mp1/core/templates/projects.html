@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Projects | Portfolio{% endblock %}
+{% block content %}
+<h1>Projects</h1>
+<div class="grid">
+  {% for p in projects %}
+  <div class="card hover-rise">
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.description }}</p>
+    {% if p.link %}
+    <a href="{{ p.link }}" target="_blank" rel="noopener" class="link">Open</a>
+    {% endif %}
+    {% if p.tags %}
+    <div class="tags">{{ p.tags }}</div>
+    {% endif %}
+  </div>
+  {% empty %}
+  <p>No projects to show.</p>
+  {% endfor %}
+</div>
+{% endblock %}

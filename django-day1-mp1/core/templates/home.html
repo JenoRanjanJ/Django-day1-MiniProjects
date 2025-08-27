@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Home | Portfolio{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1 class="title">Hi, I’m Your Name</h1>
+  <p class="subtitle">Developer building clean web experiences</p>
+  <a href="{% url 'projects' %}" class="btn">View Projects</a>
+</section>
+<section>
+  <h2>Featured Projects</h2>
+  <div class="grid">
+    {% for p in featured %}
+    <div class="card">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.description }}</p>
+      {% if p.link %}
+      <a href="{{ p.link }}" target="_blank" rel="noopener" class="link">Open</a>
+      {% endif %}
+      {% if p.tags %}
+      <div class="tags">{{ p.tags }}</div>
+      {% endif %}
+    </div>
+    {% empty %}
+    <p>No featured projects yet.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

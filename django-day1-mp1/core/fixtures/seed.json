@@ -1,0 +1,60 @@
+[
+  {
+    "model": "core.project",
+    "pk": 1,
+    "fields": {
+      "title": "Portfolio Site",
+      "description": "Personal site with projects and blog.",
+      "link": "https://example.com",
+      "tags": "Django, HTML, CSS",
+      "featured": true
+    }
+  },
+  {
+    "model": "core.project",
+    "pk": 2,
+    "fields": {
+      "title": "API Service",
+      "description": "REST API with authentication.",
+      "link": "",
+      "tags": "Django REST, JWT",
+      "featured": false
+    }
+  },
+  {
+    "model": "core.project",
+    "pk": 3,
+    "fields": {
+      "title": "Frontend App",
+      "description": "Reactive UI with dynamic charts.",
+      "link": "",
+      "tags": "JS, Charts",
+      "featured": true
+    }
+  },
+  {
+    "model": "core.skill",
+    "pk": 1,
+    "fields": { "name": "Python", "level": 5, "is_primary": true }
+  },
+  {
+    "model": "core.skill",
+    "pk": 2,
+    "fields": { "name": "Django", "level": 5, "is_primary": true }
+  },
+  {
+    "model": "core.skill",
+    "pk": 3,
+    "fields": { "name": "JavaScript", "level": 4, "is_primary": true }
+  },
+  {
+    "model": "core.skill",
+    "pk": 4,
+    "fields": { "name": "HTML/CSS", "level": 4, "is_primary": false }
+  },
+  {
+    "model": "core.skill",
+    "pk": 5,
+    "fields": { "name": "Docker", "level": 2, "is_primary": false }
+  }
+]
